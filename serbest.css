@@ -1,0 +1,600 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f8f8f8;
+    font-family: 'Playfair Display', serif;
+    color: #171717;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 45px;
+}
+button{
+    border: none;
+    color: white;
+    background-color: #171717;
+    cursor: pointer;
+    padding: 11px 23px;
+    border-radius: 30px;
+    font-size: 11px;
+}
+nav{
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-size: 19px;
+    font-weight: 600;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    gap: 35px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #555;
+    font-size: 12px;
+}
+nav ul li a:hover{
+    color: black;
+}
+.btn{
+    padding: 10px 25px;
+}
+.icons{
+    display: flex;
+    align-items: center;
+    gap: 350px;
+    margin-top: 25px;
+    height: 30px;
+}
+.discover{
+    background-color: transparent;
+    color: #222;
+    border: 1px solid #333;
+    padding: 5px 10px;
+    font-size: 10px;
+}
+.discover i{
+    margin-right: 5px;
+}
+.icons .fa-plane{
+    font-size: 60px;
+    color: #999;
+    transform: rotate(-25deg);
+}
+.embark{
+    width: 48%;
+    margin-top: 15px;
+}
+.embark p:first-child{
+    font-size: 53px;
+    line-height: 1.2;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+.embark p:last-child{
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    line-height: 1.8;
+    color: #777;
+}
+.bali-card{
+    position: absolute;
+    top: 12%;
+    right: 5%;
+    width: 42%;
+    height: 370px;
+    border-radius: 200px 200px 180px 180px;
+    background-image: url("https://media.istockphoto.com/id/2157291795/photo/happy-tourist-couple-taking-selfie-while-exploring-the-city.jpg?s=1024x1024&w=is&k=20&c=moxUxATJna7xz7Ut_0VeVT3n-0EE020H3Lv8vVwXj30=");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    overflow: visible;
+}
+.bali-card::before{
+    content:"";
+    position: absolute;
+    width: 200px;
+    height: 100px;
+    background-color: #ef8267;
+    border-radius: 110px 110px 0 0;
+    bottom: 0;
+    left: -20px;
+    z-index: 2;
+}
+
+.destination-info{
+    position: absolute;
+    top: 25%;
+    left: -15px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 11px;
+    z-index: 3;
+}
+.destination-info .location{
+    background-color:transparent;
+    margin-bottom: 7px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    width: fit-content;
+}   
+.destination-info span{
+    display: block;
+    color: #888;
+    font-size: 9px;
+}
+.bali-small-img{
+    width: 150px;
+    height: 80px;
+    background-image: url("https://media.istockphoto.com/id/675172642/photo/pura-ulun-danu-bratan-temple-in-bali.jpg?s=1024x1024&w=is&k=20&c=TunuTdRBTO-9iiTrfyRl-hrhxwzkZu_f_QmJ5HC0Q3g=");
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+.search-bar{
+    width: 400px;
+    height: 48px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 5px 7px 5px 17px;
+    margin-top: 22px;
+    background-color: white;
+    position: relative;
+    z-index: 3;
+}
+.search-bar i{
+    color: #aaa;
+    font-size: 13px;
+}
+.search-bar input{
+    flex: 1;
+    border: none;
+    min-width: 0;
+    outline: none;
+    padding: 10px;
+    font-size: 11px;
+    background-color: transparent;
+}
+.search-bar button{
+    padding: 10px 22px;
+}
+.global-partner{
+    margin-top: 35px;
+    padding-bottom: 65px;
+}
+.global-partner p{
+    margin-bottom: 17px;
+    font-size: 17px;
+}
+.partner-icons{
+    display: flex;
+    gap: 40px;
+    font-size: 20px;
+}
+.our-features{
+    padding: 20px 0 100px;
+    text-align: center;
+}
+.feature-title{
+    font-size: 38px;
+    font-weight: 600;
+    margin-bottom: 50px;
+}
+.features-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+}
+.features-container article{
+    width: 33%;
+    position: relative;
+    text-align: center;
+
+}
+.features-container article::after{
+    content: "";
+    position: absolute;
+    top: 24px;
+    left: calc(50% + 24px);
+    width: calc(100% - 13px);
+    border-top: 1px dashed #999;
+}
+.features-container article:last-child::after{
+    display: none;
+}
+.number{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #171717;
+    color: white;
+    font-size: 14px;
+    margin: 0 auto 25px;
+}
+.features-container article p{
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+.features-container article span:last-child{
+    display: block;
+    color: #888;
+    font-family: 'DM Sans' ,sans-serif;
+    font-size: 10px;
+    line-height: 1.8;
+
+}
+.services{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding: 20px 0 100px;
+}
+.services .fa-plane{
+    display: none;
+}
+.service-text{
+    width: 43%;
+}
+.service-title{
+    font-size:39px ;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 35px;
+}
+.service-text article{
+    margin-bottom: 25px;
+}
+.service-text article p{
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+.service-text article span{
+   display: block;
+    color: #888;
+    font-family: 'DM Sans' ,sans-serif;
+    font-size: 11px;
+    line-height: 1.7; 
+}
+.service-images{
+    width: 52%;
+    height: 390px;
+    position: relative;
+}
+.service-images div{
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+}
+.img1{
+    width: 175px;
+    height: 175px;
+    top: 0;
+    left: 10px;
+    background-image: url("https://media.istockphoto.com/id/2149868249/photo/woman-packing-suitcase.jpg?s=612x612&w=is&k=20&c=aslUwKZP8ZLsTj5nSN9OCFm9HhYFSHdvxi0p8zJ3XNo=");
+}
+.img2{
+    width: 240px;
+    height: 240px;
+    top: 45px;
+    right: 0;
+    background-image: url("https://media.istockphoto.com/id/1318911317/photo/i-look-good.jpg?s=612x612&w=is&k=20&c=fpA8JBAmLrrZpgZxH7shZYi4weElYSVSIwiEC7S4UHI=");
+}
+.img3{
+    width: 190px;
+    height: 190px;
+    bottom: 0;
+    left: 15px;
+    background-image: url("https://media.istockphoto.com/id/945652968/photo/luggage-with-woven-beach-hat-and-sunglasses-on-green-background-minimalistic-vacation-concept.jpg?s=612x612&w=is&k=20&c=6pirMgdnULTHDNWoQURwkEx_YEBBmmIKQN0wcLEb45w=");
+}
+.img4{
+    width: 130px;
+    height: 130px;
+    bottom: 5px;
+    right: 35px;
+    background-image: url("https://media.istockphoto.com/id/2162369826/vector/travel-banner-collage1.jpg?s=612x612&w=is&k=20&c=igOKtAPPAbfa8_3-gLURLUHRx260muX5tkkjV4PjJL4=");
+}
+.our-stories{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 40px 0 100px;
+}
+.story-img{
+    width: 48%;
+    height: 380px;
+    position: relative;
+    border-radius: 25px;
+    background-color: #f9c94d;
+    background-image: url("https://media.istockphoto.com/id/2150678874/photo/young-woman-boarding-an-airplane.jpg?s=1024x1024&w=is&k=20&c=eMfavGvBPTk6aJ3pGcHRtQOiPvl6Oje_RjQdi1kbSo8=");
+    background-position: center;
+    background-size: cover;
+}
+.location-card{
+    position: absolute;
+    right: -40px;
+    top: 45%;
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 5px 20px #00000010;
+}
+.location-card i{
+    font-size: 25px;
+    color: #dba92e;
+}
+.location-card p{
+    font-size: 21px;
+}
+.stories-content{
+    width: 48%;
+}
+.stories-content p{
+    font-size: 39px;
+    line-height: 1.2;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+.stories-content span{
+    font-family: 'DM Sans', sans-serif;
+    color: #888;
+    font-size: 11px;
+    line-height: 1.8;
+    display: block;
+}
+.stories-stats{
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+.stories-stats p{
+    background-color: white;
+    padding: 20px 12px;
+    border-radius: 12px;
+    font-size: 17px;
+    flex: 1;
+    text-align: center;
+}
+.destinations{
+    position: relative;
+    padding: 20px 0 100px;
+}
+.destination-title{
+    margin-bottom: 35px;
+    line-height: 1.2;
+    font-size: 39px;
+    font-weight: 600;
+    width: 40%;
+}
+.destination-cards{
+    width: 100%;
+}
+.destination-cards .destination-card{
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    position: static;
+    width: 100%;
+    height: auto;
+    background-image: none;
+}
+.destination-img-img1 ,
+.destination-img-img2,
+.destination-img-img3{
+    background-color: white;
+    padding: 12px;
+    border-radius: 17px;
+    position: relative;
+    min-width: 0;
+    flex: 1;
+}
+.destination-img-img1::before,
+.destination-img-img2::before,
+.destination-img-img3::before{
+    content: "";
+    display: block;
+    height: 180px;
+    border-radius: 12px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 12px;
+}
+.destination-img-img1::before{
+    background-image: url("https://media.istockphoto.com/id/648477278/photo/big-ben-in-london.jpg?s=1024x1024&w=is&k=20&c=Kfk_rH2PZBZ9AM5pn-lG6_Cgh_2hWiwtowVRlPgvwOc=");
+}
+.destination-img-img2::before{
+    background-image: url("https://media.istockphoto.com/id/1136324597/photo/scenic-aerial-view-of-two-boats-on-sea-in-thailand.jpg?s=1024x1024&w=is&k=20&c=pinEn5zP-GwZqHmjk2YWWVo3S0pasdkuGkhrCFNZISo=");
+}
+.destination-img-img3::before{
+    background-image: url("https://media.istockphoto.com/id/587804246/photo/shanghai-skyline.jpg?s=612x612&w=is&k=20&c=ZQVDr9fMbidXLbxkxKFPTh9QEavhJf7nP7O4jPmrI2E=");
+}
+.destination-img-img1 p ,
+.destination-img-img2 p,
+.destination-img-img3 p{
+    font-size: 16px;
+    margin-bottom: 8px;
+
+}
+.destination-img-img1 span ,
+.destination-img-img2 span,
+.destination-img-img3 span{
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    color: #777;
+}
+.destination-img-img1 span i ,
+.destination-img-img2 span i, 
+.destination-img-img3 span i{
+    color: #171717;
+    margin-right: 5px;
+}
+.destination-img-img1 button ,
+.destination-img-img2 button,
+.destination-img-img3 button{
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    padding: 9px 17px;
+    font-size: 10px;
+}
+.destination-arrows{
+    position: absolute;
+    right: 0;
+    top: 35px;
+    display: flex;
+    gap: 15px;
+}
+.destination-arrows i{
+    width: 45px;
+    height: 45px;
+    border: 1px solid #222;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.destination-arrows i:last-child{
+    background-color: #171717;
+    color: white;
+}
+.revolution{
+    padding: 20px 0 100px;
+}
+.revolution-title{
+    text-align: center;
+    font-size: 39px;
+    font-weight: 600;
+    line-height: 1.2;
+    max-width: 500px;
+    margin: 0 auto 45px;
+}
+.revolution-cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+.revolution-card{
+    width: 33%;
+    border-right: 1px solid #ddd;
+    padding-right: 25px;
+}
+.revolution-card:last-child{
+    border: none;
+}
+.revolution-card div{
+    width: 100%;
+    height: 200px;
+    border-radius: 17px;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 18px;
+}
+.revolution-img-img4{
+    background-image: url("https://media.istockphoto.com/id/2096604238/photo/aerial-beach-and-coconut-trees-on-a-calm-island-in-the-morning.jpg?s=612x612&w=is&k=20&c=nxqun9B_crNw5nv-DSXngcz1PGuaFK_JlZAHMV2k9_E=");
+}
+.revolution-img-img5{
+    background-image: url("https://media.istockphoto.com/id/1419610165/photo/cropped-photo-of-an-unrecognizable-woman-putting-a-cosmetic-bag-in-her-suitcase.jpg?s=612x612&w=is&k=20&c=eTB4YzyEjUj9FaMbGgFHjE9fnDlB-OGZ3MI2q-7_5gs=");
+}
+.revolution-img-img6{
+    background-image: url("https://media.istockphoto.com/id/1497396873/photo/ready-for-starting-my-beach-holiday.jpg?s=612x612&w=is&k=20&c=ucfjKIhYb5zFtR5soQ63nP2u2eGnZw3dYRvxMqBgj3k=");
+}
+.revolution-card p{
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+.revolution-card span{
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    color: #888;
+    line-height: 1.8;
+    display: block;
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 40px 0 50px;
+}
+.footer div{
+    flex: 1;
+}
+.footer p{
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+.footer-logo span{
+    font-family: 'DM Sans' , sans-serif;
+    color: #888;
+    font-size: 11px;
+    line-height: 1.8;
+}
+.footer ul{
+    list-style-type: none;
+}
+.footer ul li{
+    font-family: 'DM Sans' , sans-serif;
+    font-size: 11px;
+    color: #777;
+    margin-bottom: 12px;
+}
+.info button{
+    position: absolute;
+    right: 8px;
+    top: 42px;
+    padding: 0px 15px;
+    font-size: 10px;
+    height: 30px;
+    background-color: #111;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  }  
+    .info{
+position: relative;
+    }
+    .info input{
+        width: 100%;
+        height: 42px;
+        border: 1px solid #ddd;
+        border-radius: 25px;
+        padding: 10px 100px 10px 15px;
+        font-size: 11px;
+        outline: none;
+        background-color: white;
+    }
+
+.info p:nth-of-type(2){
+    margin-top: 25px;
+}
+.social-media{
+    display: flex;
+    gap: 25px;
+}
+.social-media i{
+    font-size: 17px;
+    cursor: pointer;
+}
